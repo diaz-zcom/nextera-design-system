@@ -1,0 +1,18 @@
+{
+  "name": "nextera-design-system",
+  "version": "1.0.0",
+  "description": "NextEra Design System: tokens, CSS components, icons and AI editor rules generated from the NextEra Figma file.",
+  "style": "dist/nextera.css",
+  "main": "dist/nextera.css",
+  "exports": {
+    ".": "./dist/nextera.css",
+    "./css/*": "./css/*",
+    "./tokens/*": "./tokens/*",
+    "./tailwind/*": "./tailwind/*",
+    "./icons/*": "./icons/*"
+  },
+  "files": ["css", "dist", "tokens", "tailwind", "icons", "AGENTS.md", "docs"],
+  "scripts": { "build": "python3 scripts/build.py" },
+  "license": "UNLICENSED",
+  "private": true
+}

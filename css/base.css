@@ -1,0 +1,24 @@
+/* NextEra Design System: base layer (optional but recommended) */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--nx-font-family-body);
+  font-size: var(--nx-font-size-14);
+  line-height: var(--nx-line-height-relaxed);
+  color: var(--nx-text-heading);
+  background: var(--nx-surface-default);
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible { outline: 2px solid var(--nx-border-focus-ring); outline-offset: 2px; }
+
+.nx-icon { width: var(--nx-icon-size-md); height: var(--nx-icon-size-md); flex: none; color: inherit; }
+.nx-icon--sm { width: var(--nx-icon-size-sm); height: var(--nx-icon-size-sm); }
+.nx-icon--lg { width: var(--nx-icon-size-lg); height: var(--nx-icon-size-lg); }
+
+.nx-visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}

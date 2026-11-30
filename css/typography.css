@@ -1,0 +1,49 @@
+/* NextEra Design System: typography
+   Every class mirrors one Figma text style. Use these instead of setting font-* by hand. */
+
+/* Albert Sans is on Google Fonts at all weights. Lato on Google Fonts ships 400/700 only,
+   so 500 (Medium) and 600 (SemiBold) need a self-hosted Lato 2.0 to render exactly. */
+@import url("https://fonts.googleapis.com/css2?family=Albert+Sans:wght@500;600;700&family=Inter:wght@400&family=Lato:wght@400;700&display=swap");
+
+/* ---- Title ---- */
+.nx-title-t1 { font-family: var(--nx-font-family-display); font-weight: var(--nx-font-weight-semibold); font-size: var(--nx-font-size-64); line-height: var(--nx-line-height-tight); letter-spacing: var(--nx-letter-spacing-tighter); }
+.nx-title-t2 { font-family: var(--nx-font-family-display); font-weight: var(--nx-font-weight-semibold); font-size: var(--nx-font-size-48); line-height: var(--nx-line-height-tight); letter-spacing: var(--nx-letter-spacing-tight); }
+
+/* ---- Heading ---- */
+.nx-heading-h1 { font-family: var(--nx-font-family-display); font-weight: var(--nx-font-weight-semibold); font-size: var(--nx-font-size-40); line-height: var(--nx-line-height-tight); letter-spacing: var(--nx-letter-spacing-tight); }
+.nx-heading-h2 { font-family: var(--nx-font-family-display); font-weight: var(--nx-font-weight-medium); font-size: var(--nx-font-size-32); line-height: var(--nx-line-height-snug); letter-spacing: var(--nx-letter-spacing-tight); }
+.nx-heading-h3 { font-family: var(--nx-font-family-display); font-weight: var(--nx-font-weight-medium); font-size: var(--nx-font-size-24); line-height: var(--nx-line-height-snug); letter-spacing: var(--nx-letter-spacing-snug); }
+.nx-heading-h4 { font-family: var(--nx-font-family-display); font-weight: var(--nx-font-weight-medium); font-size: var(--nx-font-size-20); line-height: var(--nx-line-height-snug); letter-spacing: var(--nx-letter-spacing-snug); }
+.nx-heading-h5 { font-family: var(--nx-font-family-display); font-weight: var(--nx-font-weight-medium); font-size: var(--nx-font-size-16); line-height: var(--nx-line-height-snug); letter-spacing: var(--nx-letter-spacing-close); }
+
+/* ---- Sub-heading ---- */
+.nx-subheading-sh1 { font-family: var(--nx-font-family-body); font-weight: var(--nx-font-weight-semibold); font-size: var(--nx-font-size-16); line-height: var(--nx-line-height-snug); letter-spacing: var(--nx-letter-spacing-near); }
+.nx-subheading-sh2 { font-family: var(--nx-font-family-body); font-weight: var(--nx-font-weight-medium); font-size: var(--nx-font-size-14); line-height: var(--nx-line-height-snug); letter-spacing: var(--nx-letter-spacing-near); }
+
+/* ---- Body ---- */
+.nx-body-b1        { font-family: var(--nx-font-family-body); font-weight: var(--nx-font-weight-medium); font-size: var(--nx-font-size-16); line-height: var(--nx-line-height-relaxed); letter-spacing: var(--nx-letter-spacing-near); }
+.nx-body-b2        { font-family: var(--nx-font-family-body); font-weight: var(--nx-font-weight-regular); font-size: var(--nx-font-size-14); line-height: var(--nx-line-height-relaxed); letter-spacing: var(--nx-letter-spacing-near); }
+.nx-body-b3        { font-family: var(--nx-font-family-body); font-weight: var(--nx-font-weight-medium); font-size: var(--nx-font-size-12); line-height: var(--nx-line-height-snug); letter-spacing: var(--nx-letter-spacing-near); }
+.nx-body-highlight { font-family: var(--nx-font-family-body); font-weight: var(--nx-font-weight-bold); font-size: var(--nx-font-size-14); line-height: var(--nx-line-height-snug); letter-spacing: var(--nx-letter-spacing-near); }
+
+/* ---- Button / label-strong ---- */
+.nx-button-1 { font-family: var(--nx-font-family-display); font-weight: var(--nx-font-weight-semibold); font-size: var(--nx-font-size-16); line-height: var(--nx-line-height-snug); letter-spacing: var(--nx-letter-spacing-close); }
+.nx-button-2 { font-family: var(--nx-font-family-display); font-weight: var(--nx-font-weight-semibold); font-size: var(--nx-font-size-14); line-height: var(--nx-line-height-snug); letter-spacing: var(--nx-letter-spacing-close); }
+
+/* ---- Prescription product styles (Figma: Prescription/Typography/...) ---- */
+.nx-rx-page-heading-medium-20   { font-family: var(--nx-font-family-display); font-weight: var(--nx-font-weight-medium); font-size: var(--nx-font-size-20); line-height: var(--nx-line-height-snug); letter-spacing: var(--nx-letter-spacing-snug); }
+.nx-rx-page-heading-medium-24   { font-family: var(--nx-font-family-display); font-weight: var(--nx-font-weight-medium); font-size: var(--nx-font-size-24); line-height: var(--nx-line-height-snug); letter-spacing: var(--nx-letter-spacing-snug); }
+.nx-rx-page-heading-semibold-26 { font-family: var(--nx-font-family-display); font-weight: var(--nx-font-weight-semibold); font-size: var(--nx-font-size-26); line-height: normal; }
+.nx-rx-page-heading-semibold-28 { font-family: var(--nx-font-family-display); font-weight: var(--nx-font-weight-semibold); font-size: var(--nx-font-size-28); line-height: normal; }
+.nx-rx-page-heading-semibold-30 { font-family: var(--nx-font-family-display); font-weight: var(--nx-font-weight-semibold); font-size: var(--nx-font-size-30); line-height: normal; }
+.nx-rx-section-heading-bold-16     { font-family: var(--nx-font-family-display); font-weight: var(--nx-font-weight-bold); font-size: var(--nx-font-size-16); line-height: normal; }
+.nx-rx-section-heading-semibold-16 { font-family: var(--nx-font-family-body); font-weight: var(--nx-font-weight-semibold); font-size: var(--nx-font-size-16); line-height: var(--nx-line-height-snug); letter-spacing: var(--nx-letter-spacing-near); }
+.nx-rx-body-regular-14      { font-family: var(--nx-font-family-body); font-weight: var(--nx-font-weight-regular); font-size: var(--nx-font-size-14); line-height: var(--nx-line-height-relaxed); letter-spacing: var(--nx-letter-spacing-near); }
+.nx-rx-body-medium-14       { font-family: var(--nx-font-family-body); font-weight: var(--nx-font-weight-medium); font-size: var(--nx-font-size-14); line-height: var(--nx-line-height-snug); letter-spacing: var(--nx-letter-spacing-near); }
+.nx-rx-body-medium-14-alt   { font-family: var(--nx-font-family-display); font-weight: var(--nx-font-weight-medium); font-size: var(--nx-font-size-14); line-height: var(--nx-line-height-snug); letter-spacing: var(--nx-letter-spacing-close); }
+.nx-rx-body-semibold-14     { font-family: var(--nx-font-family-display); font-weight: var(--nx-font-weight-semibold); font-size: var(--nx-font-size-14); line-height: var(--nx-line-height-snug); letter-spacing: var(--nx-letter-spacing-close); }
+.nx-rx-body-semibold-14-alt { font-family: var(--nx-font-family-display); font-weight: var(--nx-font-weight-semibold); font-size: var(--nx-font-size-14); line-height: var(--nx-line-height-compact); }
+.nx-rx-compact-body-regular-12    { font-family: var(--nx-font-family-ui); font-weight: var(--nx-font-weight-regular); font-size: var(--nx-font-size-12); line-height: normal; }
+.nx-rx-compact-body-medium-12     { font-family: var(--nx-font-family-body); font-weight: var(--nx-font-weight-medium); font-size: var(--nx-font-size-12); line-height: var(--nx-line-height-snug); letter-spacing: var(--nx-letter-spacing-near); }
+.nx-rx-compact-body-medium-12-alt { font-family: var(--nx-font-family-body); font-weight: var(--nx-font-weight-medium); font-size: var(--nx-font-size-12); line-height: var(--nx-line-height-compact); }
+.nx-rx-compact-body-semibold-12   { font-family: var(--nx-font-family-body); font-weight: var(--nx-font-weight-semibold); font-size: var(--nx-font-size-12); line-height: var(--nx-line-height-snug); letter-spacing: var(--nx-letter-spacing-near); }
